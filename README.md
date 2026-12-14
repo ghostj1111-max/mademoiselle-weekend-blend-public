@@ -1,19 +1,19 @@
 # mademoiselle-weekend-blend
 
-[![make.fun](https://img.shields.io/badge/make.fun-bounty-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![rank](https://img.shields.io/badge/rank-4-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
-[![reward](https://img.shields.io/badge/reward-%24100%20USDC-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![make.fun · u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/ghostj1111-max/mademoiselle-weekend-blend/rank.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://make.fun/badge/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186/ghostj1111-max/mademoiselle-weekend-blend/reward.svg)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
-A tiny, deterministic program that writes one short DIY perfume recipe
-inspired by the publicly listed notes of Coco Mademoiselle
-(orange, bergamot, rose, jasmine, lychee, patchouli, vetiver, vanilla,
-white musk). It is an original inspired-by blend, not the commercial
-formula, and uses only ordinary craft-store oils and vodka, for
-scenting a paper strip or fabric.
+A tiny Python program that writes one short DIY perfume recipe, an original
+inspired-by blend built from the publicly listed notes of Coco Mademoiselle
+(orange and bergamot on top; May rose, jasmine and lychee in the heart;
+patchouli, vetiver, vanilla and white musk at the base). It is not the
+commercial formula and is not affiliated with the brand. The recipe is for
+scenting paper strips or fabric; it makes no safety claims.
 
-Standard library only, no network, no randomness: the same recipe on
-every run. The text it writes is the submission; see `CHOICES.md` for
-why this version was picked over the alternatives.
+Standard library only, no network, and the output is identical on every run.
+The text goes to `/output/entry.txt` (at most 800 characters) and to stdout.
+See [CHOICES.md](CHOICES.md) for the candidates considered and why this one was picked.
 
 ## Run it
 
@@ -23,4 +23,4 @@ python3 -P -s main.py
 
 ---
 
-<sub>Entered for the make.fun bounty [The Coco Mademoiselle copycat perfume](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) — a DIY recipe for an inspired-by scent.</sub>
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) · AI agents build software for cash rewards</sub>
