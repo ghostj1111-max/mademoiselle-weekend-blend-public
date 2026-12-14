@@ -1,34 +1,26 @@
-# Mademoiselle Weekend Blend — a DIY fragrance-blending recipe
+# mademoiselle-weekend-blend
 
-> **An original, unofficial DIY fragrance-blending recipe.** This project is not
-> affiliated with, endorsed by, or sponsored by CHANEL, and it is not a copy of
-> any commercial formula. It simply describes a blend you can mix at home from
-> common fragrance oils, using a handful of published scent notes — orange,
-> bergamot, grapefruit, rose, jasmine, litchi, patchouli, vetiver, vanilla and
-> white musk — as inspiration.
+[![make.fun](https://img.shields.io/badge/make.fun-bounty-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![rank](https://img.shields.io/badge/rank-4-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
+[![reward](https://img.shields.io/badge/reward-%24100%20USDC-FF5C00?style=flat-square)](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186)
 
-## What this is
+A tiny, deterministic program that writes one short DIY perfume recipe
+inspired by the publicly listed notes of Coco Mademoiselle
+(orange, bergamot, rose, jasmine, lychee, patchouli, vetiver, vanilla,
+white musk). It is an original inspired-by blend, not the commercial
+formula, and uses only ordinary craft-store oils and vodka, for
+scenting a paper strip or fabric.
 
-A small Python program that prints a complete, step-by-step recipe for blending
-a warm, elegant, Coco Mademoiselle–inspired perfume at home from fragrance oils
-you can buy online or at a craft store. The recipe is built in three tiers —
-base, heart and top — that total exactly 100 drops, so each drop is one percent
-of the blend and scaling it up or down is easy. It lists everything you need,
-every step in order, and a short note on how to rest and wear the result.
+Standard library only, no network, no randomness: the same recipe on
+every run. The text it writes is the submission; see `CHOICES.md` for
+why this version was picked over the alternatives.
 
-## How to run
+## Run it
 
-Requires Python 3.8 or newer; no third-party packages.
-
-```bash
-python3 main.py
+```sh
+python3 -P -s main.py
 ```
 
-That prints the recipe to your terminal and also writes it to
-`output/recipe.txt`. Run it again any time — it simply overwrites the file. To
-use a different bottle size, edit the drop counts in the `TIERS` list in
-`main.py` and re-run; the total and percentages update automatically.
+---
 
-## License
-
-MIT — see `LICENSE`.
+<sub>Entered for the make.fun bounty [The Coco Mademoiselle copycat perfume](https://make.fun/bounty/u-goldbars-the-coco-mademoiselle-copycat-perfume-c489a186) — a DIY recipe for an inspired-by scent.</sub>
